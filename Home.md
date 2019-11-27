@@ -34,4 +34,4 @@
 * 	Заведующий складом.
 * 	Кладовщик.
 
-![](https://github.com/KravchenkoDS/git_instruction/blob/master/Warehouse.jpg)
+![](https://github.com/KravchenkoDS/git_instruction/blob/master/Warehouse.JPG)
